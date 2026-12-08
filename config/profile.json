@@ -1,0 +1,249 @@
+{
+  "impact": [
+    {
+      "value": "50+",
+      "label": "Technical sessions"
+    },
+    {
+      "value": "5,000+",
+      "label": "Attendees reached"
+    },
+    {
+      "value": "4",
+      "label": "Microsoft & GitHub certifications"
+    }
+  ],
+  "toolbox": [
+    {
+      "category": "Cloud platforms",
+      "items": [
+        [
+          "azure",
+          "Microsoft Azure"
+        ]
+      ],
+      "status": "hands-on"
+    },
+    {
+      "category": "Operating systems & infrastructure",
+      "items": [
+        [
+          "linux",
+          "Linux"
+        ],
+        [
+          "ubuntu",
+          "Ubuntu"
+        ],
+        [
+          "centos",
+          "CentOS Stream"
+        ],
+        [
+          "vagrant",
+          "Vagrant"
+        ],
+        [
+          "vmware",
+          "VMware"
+        ],
+        [
+          "nginx",
+          "Nginx"
+        ],
+        [
+          "tomcat",
+          "Apache Tomcat"
+        ]
+      ],
+      "status": "hands-on"
+    },
+    {
+      "category": "CI/CD & automation",
+      "items": [
+        [
+          "git",
+          "Git"
+        ],
+        [
+          "github",
+          "GitHub"
+        ],
+        [
+          "githubactions",
+          "GitHub Actions"
+        ],
+        [
+          "bash",
+          "Bash"
+        ],
+        [
+          "python",
+          "Python"
+        ]
+      ],
+      "status": "hands-on"
+    },
+    {
+      "category": "Databases & infrastructure services",
+      "items": [
+        [
+          "mysql",
+          "MySQL"
+        ],
+        [
+          "memcached",
+          "Memcached"
+        ],
+        [
+          "rabbitmq",
+          "RabbitMQ"
+        ],
+        [
+          "nfs",
+          "NFS"
+        ]
+      ],
+      "status": "hands-on"
+    },
+    {
+      "category": "Supporting development",
+      "items": [
+        [
+          "java",
+          "Java"
+        ],
+        [
+          "spring",
+          "Spring Boot"
+        ],
+        [
+          "maven",
+          "Maven"
+        ]
+      ],
+      "status": "hands-on"
+    },
+    {
+      "category": "Currently learning",
+      "items": [
+        [
+          "amazonwebservices",
+          "AWS · cloud"
+        ],
+        [
+          "docker",
+          "Docker · containers"
+        ]
+      ],
+      "status": "learning"
+    }
+  ],
+  "credentials": [
+    {
+      "code": "AZ-104",
+      "title": "Microsoft Certified: Azure Administrator Associate",
+      "provider": "Microsoft",
+      "lines": [
+        "Azure Administrator",
+        "Associate"
+      ],
+      "credential_id": "23031adf6fd06e8a"
+    },
+    {
+      "code": "AZ-900",
+      "title": "Microsoft Certified: Azure Fundamentals",
+      "provider": "Microsoft",
+      "lines": [
+        "Azure",
+        "Fundamentals"
+      ],
+      "credential_id": "19c1d799945f4da9"
+    },
+    {
+      "code": "GH-200",
+      "title": "GitHub Actions",
+      "provider": "GitHub",
+      "lines": [
+        "GitHub",
+        "Actions"
+      ],
+      "credential_id": "a0f487c27bc46143"
+    },
+    {
+      "code": "GH-900",
+      "title": "GitHub Foundations",
+      "provider": "GitHub",
+      "lines": [
+        "GitHub",
+        "Foundations"
+      ],
+      "credential_id": "6540d375e30bdf23"
+    }
+  ],
+  "projects": [
+    {
+      "repository": "devops-multi-tier-deployment",
+      "title": "Multi-tier Linux Infrastructure Deployment",
+      "lines": [
+        "Multi-tier Linux",
+        "Infrastructure Deployment"
+      ],
+      "category": "INFRASTRUCTURE",
+      "icons": [
+        "vagrant",
+        "nginx",
+        "tomcat",
+        "mysql"
+      ],
+      "description": "Nginx balances requests across two Tomcat servers on seven Linux VMs provisioned with Vagrant and VMware. The lab uses MySQL, Memcached and NFS, monitors RabbitMQ, and documents what happened when one Tomcat server went offline.",
+      "highlight": "7 VMs · 2 Tomcat nodes · failover tests"
+    },
+    {
+      "repository": "linux-server-health-monitor",
+      "title": "Linux Server Health Monitoring & Auto-Recovery",
+      "lines": [
+        "Linux Server Health Monitoring",
+        "& Auto-Recovery"
+      ],
+      "category": "SYSTEM RELIABILITY",
+      "icons": [
+        "linux",
+        "bash",
+        "nginx"
+      ],
+      "description": "A cron job checks CPU, memory, disk, network connectivity and website availability. When Nginx or MySQL stops, the Bash script attempts a restart, verifies the result and writes it to a persistent log.",
+      "highlight": "Cron checks · restart verification"
+    },
+    {
+      "repository": "azure-staticweb-demo",
+      "title": "Azure Static Web Apps Deployment",
+      "lines": [
+        "Azure Static Web Apps",
+        "Deployment"
+      ],
+      "category": "CONTINUOUS DELIVERY",
+      "icons": [
+        "azure",
+        "githubactions",
+        "git"
+      ],
+      "description": "A Student Ambassadors workshop demo follows a change from a GitHub push through a GitHub Actions workflow to an automated Azure Static Web Apps deployment.",
+      "highlight": "Git push → workflow → deployment"
+    },
+    {
+      "repository": "certloop",
+      "title": "CertLoop",
+      "lines": [
+        "CertLoop"
+      ],
+      "category": "PROCESS AUTOMATION",
+      "icons": [
+        "python",
+        "github"
+      ],
+      "description": "CertLoop turns participant CSVs into batches of personalized PDF certificates. An operator confirms the email send and can track each delivery, retry failures and export the results.",
+      "highlight": "CSV → PDF batch → tracked email"
+    }
+  ]
+}

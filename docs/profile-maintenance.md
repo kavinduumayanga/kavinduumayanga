@@ -1,61 +1,61 @@
-# Profile maintenance
+# Maintaining the CloudOps profile
 
-The profile combines GitHub-native Markdown with four small, self-hosted SVGs. It uses no JavaScript, custom README CSS, external fonts, statistics widgets, or runtime icon CDN.
+[Dark desktop preview](previews/profile-1280-dark.png) · [Light desktop preview](previews/profile-1280-light.png) · [Mobile preview](previews/profile-390-dark.png)
 
-## Design assets
+## Edit the profile
 
-- `assets/hero.svg` and `assets/hero-mobile.svg` form the responsive Linux terminal header.
-- `assets/devops-pipeline.svg` and `assets/devops-pipeline-mobile.svg` show the Code → Build → Test → CI/CD → Deploy → Monitor learning path.
-- The mobile assets are selected at browser widths of 900 px or below. This accounts for GitHub's profile sidebar, which can leave a narrow README column before the site itself switches to its phone layout.
-- All custom visuals use a charcoal panel with green, cyan, and blue accents so they remain readable in GitHub light and dark themes.
-- The SVGs include titles, descriptions, view boxes, and meaningful README alternative text.
+Edit the introduction, timeline and footer directly in [the README](../README.md). Keep the public contact links there. No email address is published.
 
-The header's command reveal runs once and its cursor blinks four times. The pipeline highlight runs twice. The underlying text, cards, connectors, and fallback image remain complete when SMIL animation is unsupported. Embedded reduced-motion media rules remove the typing clip and hide decorative motion when the browser propagates that preference into image documents.
+[The profile configuration](../config/profile.json) supplies the toolbox, credential records, project cards and community metrics. Update the three `impact` entries when the owner revises the figures. GitHub activity never changes them. Toolbox groups have a `status` field so technologies can move from learning to hands-on when there is project evidence. Each tool pairs a local icon filename with a readable name.
 
-## Technology icons
+Project entries include the repository slug, title, display lines, icons, engineering highlight and description. A new credential needs its individual Microsoft Learn credential ID and the issuer's corresponding badge at `assets/certifications/<code>-badge.svg`. Preserve the original artwork. The generator produces a separate card with the same code.
 
-The 13 icons under `assets/icons/` come from [Devicon](https://github.com/devicons/devicon) revision `6a37858047b0e8d9c9c0e68f4a071fc410652e89`. Their MIT license is retained at `assets/icons/LICENSE`. The files are local and require no third-party image request at profile-render time.
+From the repository root, run:
 
-## Evidence behind the content
+```sh
+python3 scripts/generate-assets.py
+python3 scripts/validate-assets.py
+git diff --check
+```
 
-Reviewed on 2026-10-24:
+The generator uses Python's standard library, reads the committed activity snapshot, and replaces only the marked blocks in the README. Commit the regenerated assets with configuration changes. The original illustrations remain available under `assets/`.
 
-- [Multi-tier Linux deployment lab](https://github.com/kavinduumayanga/devops-multi-tier-deployment): seven Vagrant-managed Linux VMs; manual service configuration; Nginx, Tomcat, MySQL, Memcached, NFS, and RabbitMQ; Java dashboard and failover testing. The project's Bash provisioning is explicitly experimental.
-- [RideLink backend](https://github.com/kavinduumayanga/ridelink-backend): a four-service university project. Kavindu owns Ride Management. The repository documents Java 21, Spring Boot, MongoDB, Maven, JWT security, REST integration, and GitHub Actions CI.
-- [CertLoop](https://github.com/kavinduumayanga/certloop): Python/FastAPI certificate generation with operator-confirmed email delivery and delivery tracking.
-- [Azure Static Web Apps demo](https://github.com/kavinduumayanga/azure-staticweb-demo): an MLSA session demo with a GitHub Actions deployment workflow for Azure Static Web Apps.
+## Sources and scope
 
-Name, SLIIT education, community roles, LinkedIn, HackerRank, and email were retained from the existing profile. Docker, Kubernetes, Terraform, Ansible, Prometheus, and Grafana are labeled as roadmap technologies. RHEL was omitted because the inspected repositories do not establish its use.
+- The [seven-VM lab](https://github.com/kavinduumayanga/devops-multi-tier-deployment) documents manual service setup, load balancing, monitoring and failover testing. Its Vagrantfile identifies Ubuntu and CentOS Stream guests.
+- The [health monitor](https://github.com/kavinduumayanga/linux-server-health-monitor) documents the resource checks, service restart attempts and cron schedule. The [Azure demo](https://github.com/kavinduumayanga/azure-staticweb-demo) includes its deployment workflow. [CertLoop](https://github.com/kavinduumayanga/certloop) documents batch generation, operator approval and delivery tracking. The [RideLink backend](https://github.com/kavinduumayanga/ridelink-backend) also supports the Spring Boot entry.
+- AWS and Docker are listed under learning. The featured repositories do not establish a completed deployment using either technology.
+- The community roles, dates and impact figures come from the owner. The [Dev Days demo](https://github.com/kavinduumayanga/github-actions-devdays-demo) and [Colombo event site](https://github.com/kavinduumayanga/global-az-bootcamp-colombo-website-react) provide public examples. The [Vagrant issue](https://github.com/hashicorp/vagrant-vmware-desktop/issues/185) is a user-submitted bug report.
+- All four credential links open individual Microsoft Learn records. Their titles, active status and common profile owner were checked against the issuer's public API on December 9, 2026 in Sri Lanka. Original contact documents and certificates are excluded from this repository.
 
-## Contribution animation
+## Artwork
 
-The existing `.github/workflows/snake.yml` remains unchanged. It retains its pinned actions, 12-hour schedule, push-to-main trigger, manual dispatch, timeout, concurrency control, and job-scoped `contents: write` permission for publishing to the `output` branch. The repository default stays `contents: read`.
+The terminal, network illustration, delivery loop, cards and graphs are generated here. The main illustrations have dark and light desktop versions and a shorter-width layout for mobile. The mobile SVG and self-contained cards adapt their palette inside the image. The banner keeps the name and roles visible throughout the boot sequence. The lifecycle trace completes in 4.5 seconds. Both diagrams remain readable without motion.
 
-The README selects separate light and dark snake assets and keeps the animation collapsed by default. The snake generator does not provide this profile's reduced-motion handling, so the native contribution-history link is also available.
+Most technology marks come from [Devicon at the pinned revision](https://github.com/devicons/devicon/tree/6a37858047b0e8d9c9c0e68f4a071fc410652e89), with its [MIT license](../assets/icons/LICENSE). The VMware mark comes from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/0f54c2ddbf50ec971b8ae81da3188617a0aead10/icons/vmware.svg), with its [CC0 dedication](../assets/icons/LICENSE-simple-icons.md). NFS uses an original shared-folder symbol. Trademark rights remain with the owners.
 
-No new secret, token, GitHub Pages site, workflow, or account setting is required. After publishing, a push to `main` triggers the existing workflow. It can also be refreshed through **Actions → Generate Snake Animation → Run workflow**.
+Official badge artwork comes from Microsoft Learn's [associate](https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg), [fundamentals](https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg), [GitHub Actions](https://learn.microsoft.com/en-us/media/learn/certification/badges/github-actions.svg) and [GitHub Foundations](https://learn.microsoft.com/en-us/media/learn/certification/badges/github-foundations.svg) assets. They identify the corresponding earned credentials.
 
-## Verification
+## Daily GitHub activity
 
-Render the README through GitHub's Markdown API, then inspect it inside the public profile layout at realistic browser widths. Local previews can replace working-tree image URLs before the changes are published. This reproduces GitHub's HTML sanitization and profile layout, but it does not verify post-push asset caching.
+The [existing snake workflow](../.github/workflows/snake.yml) runs daily at **08:07 Sri Lanka time** (02:37 UTC), on a push to main and on manual dispatch. Pull requests run read-only validation. Only the publishing job has write permission. It publishes to the existing `output` branch. No job pushes to main, and no personal access token, hosting service or new secret is required.
 
-Before committing:
+The daily report uses GitHub's public repository and language APIs and the signed-out contribution calendar. It counts owned, public, non-fork repositories and their received stars. Language shares weight code bytes across these repositories. The streak counts consecutive active dates in the trailing 365-day UTC window and allows today to remain open. The twelve bars cover consecutive seven-day periods ending on the snapshot date. The calendar can include anonymous contributions the owner has made visible on their profile.
 
-1. Parse every local SVG as XML and check local image references and alternative text.
-2. Preview desktop and mobile layouts in light and dark themes.
-3. Confirm the narrow profile terminal does not require horizontal scrolling.
-4. Verify both pipeline layouts, reduced-motion behavior, and static animation fallbacks.
-5. Check project, social, activity, and snake URLs.
-6. Run `actionlint .github/workflows/snake.yml` and `git diff --check`.
+The pinned snake action supplies the animation. The workflow combines it with the dashboard at the two existing snake URLs. A text report and machine-readable data accompany the images on `output`. A failed fetch or incomplete calendar stops publication, leaving the previous report intact. The README also includes a dated local snapshot with a text equivalent. It changes only when deliberately refreshed:
 
-LinkedIn may reject automated requests even when the profile URL works normally. A `mailto:` link cannot verify mailbox ownership.
+```sh
+python3 scripts/fetch-activity.py assets/stats/snapshot.json
+python3 scripts/generate-assets.py
+python3 scripts/validate-assets.py
+```
 
-## Results for this redesign
+## Rendering and release checks
 
-- GitHub's Markdown API rendered the README successfully and retained both responsive image sources, all four project links, the terminal block, and the contribution details section.
-- The rendered README was placed inside the actual public GitHub profile layout for visual review. Desktop and mobile previews passed at browser widths of 1280, 1024, 768, 390, and 320 px across light and dark themes. The measured README column ranged from 846 to 238 px with no page overflow or broken images.
-- The narrow terminal copy was shortened after the first mobile review so every line remains readable without horizontal scrolling. The mobile pipeline connector was also corrected to preserve the six-stage sequence.
-- All four custom SVGs parse as XML, keep their text within their view boxes, use unique IDs, and contain no scripts, `foreignObject`, or external embedded images. Normal animation sampling, reduced-motion rules, and animation-free fallback checks passed.
-- All GitHub project, activity, workflow, and snake URLs plus HackerRank returned HTTP 200. LinkedIn returned HTTP 999 to the automated request; the established profile URL was retained.
-- `actionlint` and `git diff --check` passed. The workflow and licensed Devicon sources are unchanged. The latest three inspected snake workflow runs succeeded.
-- Modified `README.md` and this maintenance guide; created four responsive SVG assets. No unrelated files, secrets, account settings, commits, pushes, or remote workflow runs were changed.
+`python3 scripts/check-render.py` uses an authenticated GitHub CLI to send the README to GitHub's Markdown API. It checks the sanitized image markup, local references, public links and credential ownership. LinkedIn returns HTTP 999 to automated requests. The link matches the owner's supplied profile URL.
+
+For visual review, `scripts/preview-profile.py` takes the sanitized markup into the signed-out GitHub profile layout and substitutes working-tree images and a locally composed report. Its optional dependencies are Playwright, Chromium and ImageMagick. They are not needed to maintain the artwork or run the daily workflow. With those installed, run `python3 scripts/preview-profile.py`, or pass `--channel chrome` to use an installed Chrome browser.
+
+Prepublication checks covered 320, 390, 768, 1024 and 1280 px viewports, both desktop themes, image decoding, mobile text overflow, SVG geometry, reduced motion, static labels, streak edge cases and workflow syntax with actionlint. Preview images show the daily composite as it will look after the first successful run.
+
+To release, review the feature branch and merge it through the normal pull request process. The merge triggers the upgraded workflow. Until its first successful publish, the existing output URLs continue to serve the previous snake. Check the first run and the live profile to confirm delivery through GitHub's image cache.
