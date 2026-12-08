@@ -1,182 +1,160 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/banners/terminal-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/terminal-dark.svg">
+  <img src="assets/banners/terminal-light.svg" width="100%" alt="Kavindu Umayanga, Aspiring Cloud &amp; DevOps Engineer and Microsoft Senior Student Ambassador. A terminal boots beside a cloud infrastructure diagram.">
+</picture>
 
-<img src="assets/hero.svg" alt="Kavindu Umayanga — aspiring DevOps engineer focused on Linux, cloud, CI/CD, and automation." width="100%"/>
+[LinkedIn](https://www.linkedin.com/in/kavindu-umayanga/) · [GitHub](https://github.com/kavinduumayanga) · [Engineering projects](#featured-projects)
 
-<br/>
+## `$ cat about-me.yaml`
 
-<a href="https://www.linkedin.com/in/kavindu-umayanga-93239b319"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/kavinduumayanga"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.hackerrank.com/kavinduumayanga"><img src="https://img.shields.io/badge/HackerRank-0d1117?style=for-the-badge&logo=hackerrank&logoColor=2ec866" alt="HackerRank"/></a>
-<a href="mailto:kavinduumayanga@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+I'm **Kavindu Umayanga**, an **Aspiring Cloud & DevOps Engineer**, **Microsoft Senior Student Ambassador**, and undergraduate at SLIIT in Sri Lanka. In my Linux lab, I like to stop a service on purpose and follow the request that fails. Seeing what breaks helps me understand the infrastructure, decide what to monitor, and work out which recovery steps I can automate.
 
-<br/><br/>
+```yaml
+location: Sri Lanka
+education: SLIIT undergrad
+focus:
+  - Cloud engineering
+  - DevOps
+  - Infra automation
+  - Linux systems and CI/CD
+exploring:
+  - Cloud-native systems
+  - System monitoring
+  - Site reliability (SRE)
+```
 
-<img src="https://img.shields.io/badge/Microsoft_Learn-Student_Ambassador-0078d4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Learn Student Ambassador"/>
-<img src="https://img.shields.io/badge/Postman-Student_Expert-ff6c37?style=flat-square&logo=postman&logoColor=white" alt="Postman Student Expert"/>
-<img src="https://img.shields.io/badge/SLIIT-Software_Engineering-00c46a?style=flat-square" alt="SLIIT Software Engineering"/>
+## `$ ls ./toolbox`
 
-</div>
+I use these tools in local labs, deployment demos and automation projects. I'm studying Amazon Web Services and Docker separately.
 
-<br/>
+<!-- toolbox:start -->
+<p>
+<img src="assets/toolbox/group-1.svg" alt="Cloud platforms — Microsoft Azure" width="316">
+<img src="assets/toolbox/group-2.svg" alt="Operating systems &amp; infrastructure — Linux, Ubuntu, CentOS Stream, Vagrant, VMware, Nginx, Apache Tomcat" width="316">
+<img src="assets/toolbox/group-3.svg" alt="CI/CD &amp; automation — Git, GitHub, GitHub Actions, Bash, Python" width="316">
+<img src="assets/toolbox/group-4.svg" alt="Databases &amp; infrastructure services — MySQL, Memcached, RabbitMQ, NFS" width="316">
+<img src="assets/toolbox/group-5.svg" alt="Supporting development — Java, Spring Boot, Maven" width="316">
+<img src="assets/toolbox/group-6.svg" alt="Currently learning — AWS · cloud, Docker · containers" width="316">
+</p>
+<!-- toolbox:end -->
 
-<div align="center">
-<img src="assets/terminal.svg" alt="Terminal: whoami, focus, status" width="100%"/>
-</div>
+## `$ cat certifications.json`
 
-<br/>
+Select a badge to open my individual credential on Microsoft Learn.
 
-## About me
+<!-- credentials:start -->
+<p>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/23031adf6fd06e8a"><img src="assets/certifications/AZ-104.svg" alt="Verify AZ-104 — Microsoft Certified: Azure Administrator Associate" width="316"></a>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/19c1d799945f4da9"><img src="assets/certifications/AZ-900.svg" alt="Verify AZ-900 — Microsoft Certified: Azure Fundamentals" width="316"></a>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/a0f487c27bc46143"><img src="assets/certifications/GH-200.svg" alt="Verify GH-200 — GitHub Actions" width="316"></a>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/6540d375e30bdf23"><img src="assets/certifications/GH-900.svg" alt="Verify GH-900 — GitHub Foundations" width="316"></a>
+</p>
 
-I'm exploring what happens beyond application code: how Linux services run, how systems talk to each other, and how deployments become repeatable.
+<details>
+<summary>Credential verification links</summary>
 
-My hands-on work includes a **seven-VM Linux infrastructure lab**, **Java and Spring Boot** backends, **GitHub Actions** CI, **Azure** deployment demos, and **Python** automation. I also share what I learn as a Microsoft Learn Student Ambassador and Postman Student Expert.
+- [AZ-104 — Microsoft Certified: Azure Administrator Associate](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/23031adf6fd06e8a)
+- [AZ-900 — Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/19c1d799945f4da9)
+- [GH-200 — GitHub Actions](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/a0f487c27bc46143)
+- [GH-900 — GitHub Foundations](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/6540d375e30bdf23)
 
-<br/>
+</details>
+<!-- credentials:end -->
 
-## Toolbox
+<a name="featured-projects"></a>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="140"><b>Linux & systems</b></td>
-    <td>
-      <img src="assets/icons/linux.svg" height="44" alt="Linux"/>&nbsp;&nbsp;
-      <img src="assets/icons/ubuntu.svg" height="44" alt="Ubuntu"/>&nbsp;&nbsp;
-      <img src="assets/icons/centos.svg" height="44" alt="CentOS Stream"/>&nbsp;&nbsp;
-      <img src="assets/icons/nginx.svg" height="44" alt="Nginx"/>
-      <br/><sub>Linux · Ubuntu · CentOS Stream · Nginx · Tomcat</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Cloud & infra</b></td>
-    <td>
-      <img src="assets/icons/azure.svg" height="44" alt="Azure"/>&nbsp;&nbsp;
-      <img src="assets/icons/vagrant.svg" height="44" alt="Vagrant"/>
-      <br/><sub>Microsoft Azure · Azure Static Web Apps · Vagrant</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>CI/CD & automation</b></td>
-    <td>
-      <img src="assets/icons/git.svg" height="44" alt="Git"/>&nbsp;&nbsp;
-      <img src="assets/icons/githubactions.svg" height="44" alt="GitHub Actions"/>&nbsp;&nbsp;
-      <img src="assets/icons/bash.svg" height="44" alt="Bash"/>
-      <br/><sub>Git · GitHub · GitHub Actions · Bash</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend</b></td>
-    <td>
-      <img src="assets/icons/java.svg" height="44" alt="Java"/>&nbsp;&nbsp;
-      <img src="assets/icons/spring.svg" height="44" alt="Spring Boot"/>&nbsp;&nbsp;
-      <img src="assets/icons/maven.svg" height="44" alt="Maven"/>&nbsp;&nbsp;
-      <img src="assets/icons/python.svg" height="44" alt="Python"/>
-      <br/><sub>Java · Spring Boot · Maven · Python</sub>
-    </td>
-  </tr>
-</table>
+## `$ ls -la ./featured-projects`
 
-<sub>Everything above has been used in projects, coursework, or local labs.</sub>
+<!-- projects:start -->
+<p>
+<a href="https://github.com/kavinduumayanga/devops-multi-tier-deployment"><img src="assets/projects/devops-multi-tier-deployment.svg" alt="Multi-tier Linux Infrastructure Deployment repository" width="354"></a>
+<a href="https://github.com/kavinduumayanga/linux-server-health-monitor"><img src="assets/projects/linux-server-health-monitor.svg" alt="Linux Server Health Monitoring &amp; Auto-Recovery repository" width="354"></a>
+<a href="https://github.com/kavinduumayanga/azure-staticweb-demo"><img src="assets/projects/azure-staticweb-demo.svg" alt="Azure Static Web Apps Deployment repository" width="354"></a>
+<a href="https://github.com/kavinduumayanga/certloop"><img src="assets/projects/certloop.svg" alt="CertLoop repository" width="354"></a>
+</p>
 
-<br/><br/>
+- **[Multi-tier Linux Infrastructure Deployment](https://github.com/kavinduumayanga/devops-multi-tier-deployment)** — Nginx balances requests across two Tomcat servers on seven Linux VMs provisioned with Vagrant and VMware. The lab uses MySQL, Memcached and NFS, monitors RabbitMQ, and documents what happened when one Tomcat server went offline.
+- **[Linux Server Health Monitoring & Auto-Recovery](https://github.com/kavinduumayanga/linux-server-health-monitor)** — A cron job checks CPU, memory, disk, network connectivity and website availability. When Nginx or MySQL stops, the Bash script attempts a restart, verifies the result and writes it to a persistent log.
+- **[Azure Static Web Apps Deployment](https://github.com/kavinduumayanga/azure-staticweb-demo)** — A Student Ambassadors workshop demo follows a change from a GitHub push through a GitHub Actions workflow to an automated Azure Static Web Apps deployment.
+- **[CertLoop](https://github.com/kavinduumayanga/certloop)** — CertLoop turns participant CSVs into batches of personalized PDF certificates. An operator confirms the email send and can track each delivery, retry failures and export the results.
+<!-- projects:end -->
 
-**Learning next** — roadmap technologies, not claims of project experience
+## `$ ./devops-lifecycle.sh`
 
-<img src="https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Kubernetes-326ce5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/Terraform-7b42bc?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
-<img src="https://img.shields.io/badge/Ansible-ee0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>
-<img src="https://img.shields.io/badge/Prometheus-e6522c?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
-<img src="https://img.shields.io/badge/Grafana-f46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
-</div>
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/animations/lifecycle-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/lifecycle-dark.svg">
+  <img src="assets/animations/lifecycle-light.svg" width="100%" alt="Plan → Code → Build → Test → Release → Deploy → Operate → Monitor. Monitoring feeds the next plan.">
+</picture>
 
-<br/>
+The part I learn the most from is the return trip. A failed health check can become a new test, a change to the deployment, or a better note for the next person debugging it.
 
-## Projects
+## `$ git log --community`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/kavinduumayanga/devops-multi-tier-deployment">Multi-tier Linux deployment lab</a></h3>
-      <sub><b>Primary DevOps project</b> · 7 Linux VMs · manually configured</sub>
-      <p>Nginx balances traffic across two Tomcat servers backed by shared MySQL, Memcached, and NFS. Includes RabbitMQ monitoring, a Java infrastructure dashboard, and documented failover tests.</p>
-      <img src="https://img.shields.io/badge/Linux-fcc624?style=flat-square&logo=linux&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Vagrant-1868f2?style=flat-square&logo=vagrant&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Tomcat-f8dc75?style=flat-square&logo=apachetomcat&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/kavinduumayanga/ridelink-backend">RideLink backend</a></h3>
-      <sub>4-service Spring Boot university project</sub>
-      <p>JWT security and GitHub Actions CI. I own <b>Ride Management</b>: ride lifecycle, driver assignment, and Driver/Fare service integration.</p>
-      <img src="https://img.shields.io/badge/Spring_Boot-6db33f?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white"/>
-      <img src="https://img.shields.io/badge/REST-009688?style=flat-square"/>
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/kavinduumayanga/certloop">CertLoop</a></h3>
-      <sub>Local-first automation tool</sub>
-      <p>Turns CSV participant data into personalized PDF certificates, with operator-confirmed email delivery and delivery tracking.</p>
-      <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/kavinduumayanga/azure-staticweb-demo">Azure Static Web Apps demo</a></h3>
-      <sub>Built for a Microsoft Learn Student Ambassadors session</sub>
-      <p>A responsive portfolio deployed through Azure Static Web Apps and GitHub Actions.</p>
-      <img src="https://img.shields.io/badge/Azure-0078d4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white"/>
-      <img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-e34f26?style=flat-square&logo=html5&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+> `AUG 2026 → PRESENT` · **Microsoft Senior Student Ambassador**<br>
+> I share what I learn about Azure and deployment automation through talks and hands-on demos.
+>
+> `MAY 2026 → PRESENT` · **Community Lead**<br>
+> Microsoft IT Pro Community Sri Lanka
+>
+> `FEB 2026 → PRESENT` · **Sub Lead — Marketing**<br>
+> MS Club of SLIIT
+>
+> `MAY 2025 → AUG 2026` · **Associate Microsoft Student Ambassador**
 
-<br/>
+**From the sessions**<br>
+At **TechXplore 2.0**, I spoke about building AI chatbots with Azure AI Foundry. For **GitHub Dev Days Sri Lanka**, I built a [build, test and deploy demo](https://github.com/kavinduumayanga/github-actions-devdays-demo). My community work also includes the [Global Azure Bootcamp Colombo event website](https://github.com/kavinduumayanga/global-az-bootcamp-colombo-website-react).
 
-## Open Source & Technical Contributions
+## `$ cat community-impact.json`
 
-**HashiCorp Vagrant VMware Desktop — Bug Report**
+<!-- impact:start -->
+<p>
+<img src="assets/impact/metric-1.svg" alt="50+ Technical sessions" width="218">
+<img src="assets/impact/metric-2.svg" alt="5,000+ Attendees reached" width="218">
+<img src="assets/impact/metric-3.svg" alt="4 Microsoft &amp; GitHub certifications" width="218">
+</p>
+<!-- impact:end -->
 
-Investigated a `Net::ReadTimeout` failure during VMware `vmnet` verification on Apple Silicon macOS using Vagrant debug logs. Submitted a detailed bug report with environment information, reproduction steps, screenshots, debugging logs, and a proposed minimal Vagrantfile for reproduction.
+These are my own reported totals across sessions, audiences and certifications. I update them separately from GitHub activity.
 
-[View GitHub Issue #185](https://github.com/hashicorp/vagrant-vmware-desktop/issues/185)
+## `$ git log --open-source`
 
-<br/>
+**[HashiCorp Vagrant VMware Desktop · Bug report #185](https://github.com/hashicorp/vagrant-vmware-desktop/issues/185)**
 
-## The loop I'm learning
+On my Apple Silicon Mac, Vagrant timed out while verifying VMware's virtual network. I traced the failure through the debug log, recorded the environment and reproduction steps, and proposed a minimal Vagrantfile so maintainers could investigate the same `Net::ReadTimeout`.
 
-<div align="center">
-<img src="assets/devops-pipeline.svg" alt="DevOps delivery loop: Code, Build, Test, CI/CD, Deploy, Monitor. Monitoring feeds the next change." width="100%"/>
-</div>
+## `$ ./github-activity.sh`
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kavinduumayanga/kavinduumayanga/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/kavinduumayanga/kavinduumayanga/output/github-contribution-grid-snake.svg" alt="Daily GitHub report with repository statistics, contribution streaks, most-used languages, recent activity and an animated contribution snake." width="100%">
+</picture>
 
-## Activity
+[Daily report files](https://github.com/kavinduumayanga/kavinduumayanga/tree/output) · [Contribution history](https://github.com/kavinduumayanga#js-contribution-activity) · [Daily refresh workflow](https://github.com/kavinduumayanga/kavinduumayanga/actions/workflows/snake.yml)
 
-<div align="center">
+<details>
+<summary>Read the saved activity report without animation</summary>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kavinduumayanga&show_icons=true&theme=dark&hide_border=true&bg_color=030a05&title_color=00ff9c&icon_color=b6f542&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinduumayanga&layout=compact&theme=dark&hide_border=true&bg_color=030a05&title_color=00ff9c&text_color=c9d1d9" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg">
+  <img src="assets/stats/activity-light.svg" alt="Dated activity snapshot. The source data is linked below." width="100%">
+</picture>
 
-<br/><br/>
+<!-- snapshot:start -->
+Through **2026-12-08 UTC**, GitHub recorded **1,085 contributions** in 365 days. My 19 original public repositories received 16 stars. My current streak is 0 days, and the longest in this window is 14 days. The leading languages by code bytes are TypeScript, Java, Python, HTML.
+<!-- snapshot:end -->
 
-<img src="https://raw.githubusercontent.com/kavinduumayanga/kavinduumayanga/output/github-contribution-grid-snake.svg" alt="Animated snake tracing the GitHub contribution calendar" width="100%"/>
+[Read the snapshot data](assets/stats/snapshot.json). Repository and language totals cover original public repositories. Streaks use consecutive contribution days in the displayed 365-day window. Today can still be in progress.
 
-<sub>Contribution snake refreshed every 12 hours by <a href="https://github.com/kavinduumayanga/kavinduumayanga/actions/workflows/snake.yml">GitHub Actions</a>.</sub>
+</details>
 
-</div>
+---
 
-<br/>
+`$ echo "Always learning. Always building."`
 
-<div align="center">
+Open to Cloud & DevOps opportunities, technical collaborations, and knowledge sharing.
 
-**Open to conversations about Linux, backend engineering, and the DevOps journey.**
+[LinkedIn](https://www.linkedin.com/in/kavindu-umayanga/) · [GitHub](https://github.com/kavinduumayanga)
 
-</div>
-
-<img src="assets/footer.svg" alt="" width="100%"/>
+`kavindu@cloudops:~$ █`
