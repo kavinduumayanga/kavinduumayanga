@@ -24,15 +24,18 @@ jobs:
       - name: Draw the public contribution calendar as a GIF
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
-          github_user_name: kavinduumayanga
+          github_user_name: ${{ github.repository_owner }}
           github_token: ${{ github.token }}
           outputs: |
-            dist/contributions.gif?palette=github&color_snake=%23007551
+            dist/contributions.gif?color_background=%230d1117&color_snake=%2300e5a0&color_dots=%23202b38,%2324475a,%23256983,%232a92b4,%2338bdf8
       - name: Prepare the output branch README
         run: |
           test -s dist/contributions.gif
           test "$(head -c 3 dist/contributions.gif)" = GIF
-          cat > dist/README.md <<'MARKDOWN'
+          # The generator runs in Docker and may leave dist owned by root.
+          install -d "$RUNNER_TEMP/calendar"
+          install -m 0644 dist/contributions.gif "$RUNNER_TEMP/calendar/contributions.gif"
+          cat > "$RUNNER_TEMP/calendar/README.md" <<'MARKDOWN'
           # Kavindu's contribution calendar
 
           ![Animated snake tracing Kavindu Umayanga's GitHub contributions](contributions.gif)
@@ -42,7 +45,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: calendar
-          path: dist/
+          path: ${{ runner.temp }}/calendar/
           retention-days: 1
           if-no-files-found: error
 
