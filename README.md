@@ -73,7 +73,7 @@
 ### `$ ./connect.sh`
 
 <p>
-  <a href="https://www.linkedin.com/in/kavinduumayanga/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kavindu-umayanga/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://github.com/kavinduumayanga"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
