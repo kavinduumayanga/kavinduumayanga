@@ -1,140 +1,597 @@
-<h1 align="center">Kavindu Umayanga</h1>
-<p align="center"><strong>Aspiring Cloud &amp; DevOps Engineer</strong><br>Microsoft Senior Student Ambassador</p>
-<p align="center">Automate everything. Build resilient infrastructure. Deploy with confidence.</p>
-<p align="center"><a href="https://www.linkedin.com/in/kavindu-umayanga/">LinkedIn</a> · <a href="https://github.com/kavinduumayanga">GitHub</a> · <a href="#featured-projects">Engineering projects</a></p>
 
-## `$ whoami`
+<!-- ==================== HEADER ==================== -->
 
-In my seven-VM Linux lab, I stopped one Tomcat server and watched where Nginx sent the next request. Experiments like that shape what I build. I want to understand how a service fails, what I can learn from its logs, and which recovery steps I can safely automate.
+<div align="center">
 
-```yaml
-name: Kavindu Umayanga
-location: Sri Lanka
-education: SLIIT undergrad
-role: >-
-  Aspiring Cloud &
-  DevOps Engineer
-community:
-  - Student Ambassador
-  - IT Pro Community lead
-interests:
-  - Linux reliability
-  - Infra automation
-  - Cloud delivery & CI/CD
-learning: [AWS, Docker]
+# KAVINDU UMAYANGA
+
+### Aspiring Cloud & DevOps Engineer
+
+**Microsoft Senior Student Ambassador**
+
+`CLOUD` · `INFRASTRUCTURE` · `AUTOMATION` · `RELIABILITY`
+
+*Building reliable systems, automating the repetitive, and engineering for scale.*
+
+[LinkedIn](https://www.linkedin.com/in/kavindu-umayanga/) ·
+[GitHub](https://github.com/kavinduumayanga) ·
+[Repositories](https://github.com/kavinduumayanga?tab=repositories)
+
+</div>
+
+```console
+┌── kavindu@cloudops ──────────────────────┐
+│                                          │
+│  [ OK ] Cloud environment initialized   │
+│  [ OK ] Infrastructure modules loaded   │
+│  [ OK ] Automation mindset activated     │
+│                                          │
+│  STATUS : Online                         │
+│  MODE   : Learn. Build. Automate.         │
+│                                          │
+└──────────────────────────────────────────┘
+
+kavindu@cloudops:~$ whoami
 ```
 
-## `$ ls ./toolbox`
+I'm an aspiring **Cloud & DevOps Engineer** passionate about understanding how systems work, automating infrastructure, and building reliable deployment workflows.
 
-### <img src="assets/icons/azure.png" width="24" height="24" alt="Microsoft Azure logo"> Cloud platforms
+Currently pursuing my undergraduate studies at **SLIIT**, while gaining hands-on experience with Linux administration, cloud infrastructure, CI/CD, and infrastructure automation.
 
-**Microsoft Azure** for deployment labs and workshops. Currently learning **Amazon Web Services (AWS)**.
+Beyond engineering, I actively contribute to technical communities as a **Microsoft Senior Student Ambassador** and share my knowledge through workshops, technical sessions, and community initiatives.
 
-### <img src="assets/icons/linux.png" width="24" height="24" alt="Linux logo"> Operating systems & infrastructure
+---
 
-Linux guests running **Ubuntu** and **CentOS Stream**, managed with **Vagrant** on **VMware Fusion**. I use **Nginx** to balance requests across **Apache Tomcat** servers.
+<!-- ==================== PROFILE ==================== -->
 
-### <img src="assets/icons/githubactions.png" width="24" height="24" alt="GitHub Actions logo"> DevOps & automation
+## `01` / System Information
 
-**Git** and **GitHub** for version control, **GitHub Actions** for CI/CD, **Bash** for service checks, and **Python** for batch jobs.
+```yaml
+user:
+  name: Kavindu Umayanga
+  location: Sri Lanka
+  education: Undergraduate @ SLIIT
 
-### <img src="assets/icons/docker.png" width="24" height="24" alt="Docker logo"> Containers
+career:
+  role: Aspiring Cloud & DevOps Engineer
+  interests:
+    - Cloud Infrastructure
+    - Infrastructure Automation
+    - Continuous Integration & Delivery
+    - System Reliability
+    - Site Reliability Engineering
 
-Currently learning **Docker**, with a focus on how an image becomes a running container.
+community:
+  - Microsoft Senior Student Ambassador
+  - Microsoft IT Pro Community Lead
 
-### <img src="assets/icons/mysql.png" width="24" height="24" alt="MySQL logo"> Databases & infrastructure services
+status:
+  learning: true
+  building: true
+  open_to_opportunities: true
+```
 
-**MySQL** for shared data, **Memcached** for caching, **RabbitMQ** for messaging, and **NFS** for shared files.
+---
 
-### <img src="assets/icons/java.png" width="24" height="24" alt="Java logo"> Supporting technologies
+<!-- ==================== TECH STACK ==================== -->
 
-**Java** and **Maven** for the lab's deployable WAR. I also use **Spring Boot** in my [RideLink coursework](https://github.com/kavinduumayanga/ridelink-backend).
+## `02` / Engineering Toolbox
 
-## `$ cat certifications`
+> `$ ls -la /usr/local/skills`
 
-| Badge | Verified credential |
-| :---: | --- |
-| <img src="assets/certifications/AZ-104.png" width="48" height="48" alt="Microsoft Certified Associate badge"> | [**AZ-104** · Microsoft Certified: Azure Administrator Associate](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/23031adf6fd06e8a) |
-| <img src="assets/certifications/AZ-900.png" width="48" height="48" alt="Microsoft Certified Fundamentals badge"> | [**AZ-900** · Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/19c1d799945f4da9) |
-| <img src="assets/certifications/GH-200.png" width="48" height="48" alt="GitHub Actions badge"> | [**GH-200** · GitHub Actions](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/a0f487c27bc46143) |
-| <img src="assets/certifications/GH-900.png" width="48" height="48" alt="GitHub Foundations badge"> | [**GH-900** · GitHub Foundations](https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/6540d375e30bdf23) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a name="featured-projects"></a>
+### ☁️ Cloud Platforms
 
-## `$ ls ./featured-projects`
+<img src="assets/icons/azure.png" width="42" alt="Microsoft Azure">
 
-### [Multi-tier Linux Infrastructure Deployment](https://github.com/kavinduumayanga/devops-multi-tier-deployment)
+`Microsoft Azure` `AWS`
 
-I configured seven Linux VMs with Vagrant and VMware Fusion. Nginx routes traffic to two Tomcat servers backed by MySQL, Memcached and NFS. A Java dashboard reports service health, including RabbitMQ. I tested Tomcat failover and documented recovery through the load balancer.
+</td>
+<td width="50%" valign="top">
 
-### [Linux Server Health Monitoring & Auto-Recovery](https://github.com/kavinduumayanga/linux-server-health-monitor)
+### 🖥️ Operating Systems
 
-A Bash script checks CPU, memory, disk, network connectivity and website availability every minute through cron. If Nginx or MySQL stops, it attempts a restart, checks whether the service came back, and writes the outcome to a persistent log.
+<img src="assets/icons/linux.png" width="42" alt="Linux">
 
-### [Azure Static Web Apps Deployment](https://github.com/kavinduumayanga/azure-staticweb-demo)
+`Linux` `Ubuntu` `CentOS Stream`
 
-I built this Student Ambassadors demo so learners could follow a change from a Git commit to a deployed site. The repository includes the GitHub Actions workflow that builds and deploys the HTML, CSS and JavaScript site to Azure Static Web Apps.
+</td>
+</tr>
 
-### [CertLoop](https://github.com/kavinduumayanga/certloop)
+<tr>
+<td valign="top">
 
-I built CertLoop to turn a participant CSV into personalized PDF certificates. The Python and FastAPI application waits for an operator to confirm the email batch, records each delivery attempt, and lets the operator retry failed sends without repeating the whole batch.
+### ⚙️ DevOps & Automation
 
-### [DevLaunch · GitHub Actions workshop](https://github.com/kavinduumayanga/github-actions-devdays-demo)
+<img src="assets/icons/githubactions.png" width="42" alt="GitHub Actions">
 
-For GitHub Dev Days Sri Lanka, I prepared a Node.js and Express service with automated tests for its `/health` endpoint. The workshop walks participants through connecting GitHub Actions to Azure App Service and checking the deployed application.
+`Git` `GitHub` `GitHub Actions`
 
-## `$ ./devops-lifecycle.sh`
+`Bash` `Python`
 
-**PLAN → CODE → BUILD → TEST → RELEASE → DEPLOY → OPERATE → MONITOR**
+</td>
+<td valign="top">
 
-↳ **Back to Plan.** If a restart appears successful but the website still fails its HTTP check, that observation gives me a test case for the next change.
+### 📦 Containers
 
-## `$ git log --community`
+<img src="assets/icons/docker.png" width="42" alt="Docker">
 
-- **August 2026 – present** · Microsoft Senior Student Ambassador
-- **May 2026 – present** · Community Lead, Microsoft IT Pro Community Sri Lanka
-- **February 2026 – present** · Sub Lead, Marketing, MS Club of SLIIT
-- **May 2025 – August 2026** · Associate Microsoft Student Ambassador
+`Docker` — Currently learning
 
-At **TechXplore 2.0**, I spoke about building AI chatbots with Azure AI Foundry. At **GitHub Dev Days Sri Lanka**, I shared the build, test and deploy workflow. For **Global Azure Bootcamp Colombo**, I helped the event team manage attendance confirmations through the registration website.
+</td>
+</tr>
 
-## `$ cat community-impact`
+<tr>
+<td valign="top">
 
-| Community work | Owner-reported total |
-| --- | ---: |
-| Technical sessions | **15+** |
-| Attendees reached | **1,000+** |
-| Microsoft and GitHub certifications | **4** |
+### 🌐 Infrastructure
 
-## `$ git log --open-source`
+`Nginx` `Apache Tomcat`
 
-**[HashiCorp Vagrant VMware Desktop · bug report #185](https://github.com/hashicorp/vagrant-vmware-desktop/issues/185)**
+`Vagrant` `VMware Fusion` `NFS`
 
-Vagrant timed out while verifying VMware networking on my Apple Silicon Mac. I followed the debug log to the `Net::ReadTimeout` and documented the environment, reproduction steps and a minimal Vagrantfile for maintainers.
+</td>
+<td valign="top">
 
-**[Global Azure Bootcamp Colombo · merged pull request #41](https://github.com/dinethsiriwardana/global-az-bootcamp-colombo-website-react/pull/41)**
+### 🗄️ Data & Messaging
 
-I connected the attendance confirmation page to the event API. Opening a valid link a second time now tells the attendee that their place is already confirmed.
+<img src="assets/icons/mysql.png" width="42" alt="MySQL">
 
-## `$ ./github-activity.sh`
+`MySQL` `Memcached` `RabbitMQ`
 
-In the 365 days through **8 December 2026 (UTC)**, GitHub recorded **1,085 contributions** on my profile. My longest streak in that window was **14 days**. Across **19** public repositories I own, excluding forks, the leading languages by code size were **TypeScript, Java, Python and HTML**.
+</td>
+</tr>
 
-[Live contribution history](https://github.com/kavinduumayanga#js-contribution-activity) · [Public repositories](https://github.com/kavinduumayanga?tab=repositories) · [Daily contribution snake](https://github.com/kavinduumayanga/kavinduumayanga/tree/output)
+<tr>
+<td valign="top">
+
+### 💻 Supporting Technologies
+
+<img src="assets/icons/java.png" width="42" alt="Java">
+
+`Java` `Spring Boot` `Maven`
+
+</td>
+<td valign="top">
+
+### 🔭 Current Focus
+
+`AWS Infrastructure`
+
+`Docker` `CI/CD`
+
+`Infrastructure Automation`
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary>Play the contribution snake from 8 December 2026</summary>
+<summary><b>View my DevOps learning roadmap</b></summary>
 
-![Animated snake tracing the squares on Kavindu's GitHub contribution calendar](assets/animations/contributions.gif)
+<br>
+
+- [x] Linux Fundamentals
+- [x] Linux Server Administration
+- [x] Networking Fundamentals
+- [x] Bash Scripting
+- [x] Virtualization & Vagrant
+- [x] Microsoft Azure Fundamentals
+- [x] AWS Fundamentals
+- [x] Git & GitHub
+- [x] GitHub Actions
+- [ ] Docker & Containerization
+- [ ] Kubernetes
+- [ ] Terraform
+- [ ] Ansible
+- [ ] Advanced CI/CD
+- [ ] Observability & Monitoring
+- [ ] Site Reliability Engineering
 
 </details>
 
 ---
 
-`$ echo "Always learning. Always building."`
+<!-- ==================== CERTIFICATIONS ==================== -->
 
-Open to Cloud & DevOps opportunities, technical collaborations, and knowledge sharing.
+## `03` / Professional Certifications
 
-[LinkedIn](https://www.linkedin.com/in/kavindu-umayanga/) · [GitHub](https://github.com/kavinduumayanga)
+> `$ cat credentials.json`
 
-`kavindu@cloudops:~$ █`
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/23031adf6fd06e8a">
+<img src="assets/certifications/AZ-104.png" width="120" alt="Azure Administrator Associate">
+</a>
+<br>
+<b>AZ-104</b>
+<br>
+Microsoft Certified
+<br>
+Azure Administrator Associate
+<br><br>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/23031adf6fd06e8a">View Credential ↗</a>
+</td>
+
+<td align="center" width="50%">
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/19c1d799945f4da9">
+<img src="assets/certifications/AZ-900.png" width="120" alt="Azure Fundamentals">
+</a>
+<br>
+<b>AZ-900</b>
+<br>
+Microsoft Certified
+<br>
+Azure Fundamentals
+<br><br>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/19c1d799945f4da9">View Credential ↗</a>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/a0f487c27bc46143">
+<img src="assets/certifications/GH-200.png" width="120" alt="GitHub Actions">
+</a>
+<br>
+<b>GH-200</b>
+<br>
+GitHub Actions
+<br><br>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/a0f487c27bc46143">View Credential ↗</a>
+</td>
+
+<td align="center">
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/6540d375e30bdf23">
+<img src="assets/certifications/GH-900.png" width="120" alt="GitHub Foundations">
+</a>
+<br>
+<b>GH-900</b>
+<br>
+GitHub Foundations
+<br><br>
+<a href="https://learn.microsoft.com/en-us/users/kavinduumayanga-3537/credentials/6540d375e30bdf23">View Credential ↗</a>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+## `04` / Infrastructure & Engineering Projects
+
+> `$ ls -la ~/projects`
+
+### 01 · Multi-tier Linux Infrastructure Deployment
+
+`INFRASTRUCTURE` `LOAD BALANCING` `LINUX`
+
+A hands-on infrastructure lab built across seven Linux virtual machines, designed to explore multi-tier application deployment, shared services, load balancing, and system availability.
+
+```text
+                   Client
+                      │
+                    Nginx
+                  Load Balancer
+                 ┌────┴────┐
+                 │         │
+              Tomcat 1  Tomcat 2
+                 │         │
+                 └────┬────┘
+                      │
+        ┌────────┬────┴────┬─────────┐
+        │        │         │         │
+      MySQL   Memcached  RabbitMQ   NFS
+```
+
+**Engineering highlights**
+
+- Seven-VM Linux infrastructure
+- Nginx load balancing
+- Distributed application servers
+- Shared database, caching and storage
+- Infrastructure health dashboard
+- Application server failover testing
+
+**Stack:** `Linux` `Vagrant` `VMware` `Nginx` `Tomcat` `MySQL` `Memcached` `RabbitMQ` `NFS`
+
+[Explore Repository ↗](https://github.com/kavinduumayanga/devops-multi-tier-deployment)
+
+---
+
+### 02 · Linux Server Health Monitoring & Auto-Recovery
+
+`AUTOMATION` `MONITORING` `RELIABILITY`
+
+A Bash-based monitoring solution that checks Linux system health and automatically attempts to recover failed services.
+
+```text
+Cron Scheduler
+      │
+      ▼
+Health Monitoring
+      │
+      ├── CPU / RAM / Disk
+      ├── Network Availability
+      ├── Website Health
+      └── Service Status
+              │
+         Failure Detected
+              │
+              ▼
+         Auto Recovery
+              │
+              ▼
+          Log Results
+```
+
+**Engineering highlights**
+
+- System resource monitoring
+- Network and website availability checks
+- Automatic Nginx and MySQL recovery
+- Persistent logging
+- Scheduled execution using Cron
+
+**Stack:** `Linux` `Bash` `Cron` `Systemd`
+
+[Explore Repository ↗](https://github.com/kavinduumayanga/linux-server-health-monitor)
+
+---
+
+### 03 · DevLaunch — Automated CI/CD Pipeline
+
+`CI/CD` `AZURE` `AUTOMATION`
+
+A practical CI/CD demonstration developed for GitHub Dev Days Sri Lanka, showcasing how application changes can move from source code to cloud deployment.
+
+```text
+Git Push
+   │
+   ▼
+GitHub Actions
+   │
+   ├── Install Dependencies
+   ├── Build
+   ├── Run Tests
+   └── Deploy
+          │
+          ▼
+   Azure App Service
+```
+
+**Stack:** `GitHub Actions` `Azure App Service` `Node.js` `Express`
+
+[Explore Repository ↗](https://github.com/kavinduumayanga/github-actions-devdays-demo)
+
+---
+
+### 04 · Azure Static Web Apps Deployment
+
+`CLOUD` `CONTINUOUS DEPLOYMENT`
+
+An Azure deployment demonstration created for a Microsoft Student Ambassadors technical session, featuring automated application deployment with GitHub Actions.
+
+**Stack:** `Microsoft Azure` `GitHub Actions` `Static Web Apps`
+
+[Explore Repository ↗](https://github.com/kavinduumayanga/azure-staticweb-demo)
+
+---
+
+### 05 · CertLoop — Process Automation
+
+`PYTHON` `AUTOMATION`
+
+A local-first automation platform that transforms CSV participant records into personalized PDF certificates and manages email delivery with delivery tracking.
+
+**Stack:** `Python` `FastAPI` `SQLite` `SMTP`
+
+[Explore Repository ↗](https://github.com/kavinduumayanga/certloop)
+
+<div align="center">
+
+[Explore All Projects →](https://github.com/kavinduumayanga?tab=repositories)
+
+</div>
+
+---
+
+<!-- ==================== DEVOPS LIFECYCLE ==================== -->
+
+## `05` / The Engineering Mindset
+
+> `$ ./devops-lifecycle.sh`
+
+```text
+    ┌──────────────────────────────────┐
+    │         CONTINUOUS LOOP          │
+    │                                  │
+    │    PLAN ──► CODE ──► BUILD       │
+    │      ▲                 │         │
+    │      │                 ▼         │
+    │   MONITOR             TEST       │
+    │      ▲                 │         │
+    │      │                 ▼         │
+    │   OPERATE ◄─ DEPLOY ◄─ RELEASE   │
+    │                                  │
+    └──────────────────────────────────┘
+```
+
+<div align="center">
+
+**Automate Everything · Fail Gracefully · Improve Continuously**
+
+</div>
+
+---
+
+<!-- ==================== COMMUNITY ==================== -->
+
+## `06` / Community & Leadership
+
+> `$ git log --community --oneline`
+
+<table>
+<tr>
+<td>
+
+### Microsoft
+
+**Senior Microsoft Student Ambassador**
+
+`Aug 2026 — Present`
+
+Technical knowledge sharing, student empowerment, community engagement, and Microsoft technology advocacy.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### Microsoft IT Pro Community — Sri Lanka
+
+**Community Lead**
+
+`May 2026 — Present`
+
+Supporting technical events, community collaboration, and professional technology initiatives.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### MS Club of SLIIT
+
+**Sub Lead — Marketing**
+
+`Feb 2026 — Present`
+
+Supporting community engagement, technical initiatives, and student-focused events.
+
+</td>
+</tr>
+</table>
+
+### Community Highlights
+
+- Global Azure Bootcamp — Sri Lanka
+- GitHub Dev Days — Sri Lanka
+- TechXplore 2.0
+- Microsoft Student Ambassador workshops
+- Azure, GitHub and technical community sessions
+
+### Community Impact
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h1>15+</h1>
+Technical Sessions
+</td>
+<td align="center" width="33%">
+<h1>1,000+</h1>
+Attendees Reached
+</td>
+<td align="center" width="33%">
+<h1>4</h1>
+Core Certifications
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- ==================== OPEN SOURCE ==================== -->
+
+## `07` / Open Source & Technical Contributions
+
+> `$ git log --open-source`
+
+### HashiCorp — Vagrant VMware Desktop
+
+`BUG REPORT` `INFRASTRUCTURE TROUBLESHOOTING`
+
+Investigated a VMware networking timeout affecting Vagrant virtual machines on Apple Silicon. Documented the environment, reproduction steps, debugging logs, and a minimal reproduction configuration.
+
+[GitHub Issue #185 ↗](https://github.com/hashicorp/vagrant-vmware-desktop/issues/185)
+
+### Global Azure Bootcamp — Colombo
+
+`MERGED PULL REQUEST` `COMMUNITY CONTRIBUTION`
+
+Contributed to the event registration platform by implementing attendance confirmation functionality and API integration.
+
+[Pull Request #41 ↗](https://github.com/dinethsiriwardana/global-az-bootcamp-colombo-website-react/pull/41)
+
+---
+
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+## `08` / GitHub Activity
+
+> `$ git log --activity`
+
+<div align="center">
+
+![GitHub contribution animation](assets/animations/contributions.gif)
+
+[Contribution History](https://github.com/kavinduumayanga#js-contribution-activity) ·
+[Public Repositories](https://github.com/kavinduumayanga?tab=repositories)
+
+</div>
+
+---
+
+<!-- ==================== CONTACT ==================== -->
+
+## `09` / Establish Connection
+
+```console
+kavindu@cloudops:~$ systemctl status career
+
+● career.service
+  Loaded: loaded
+  Active: active (learning & building)
+
+  Focus:
+    Cloud Engineering
+    DevOps Engineering
+    Infrastructure Automation
+
+  Availability:
+    Internships
+    Technical Collaborations
+    Open Source
+    Knowledge Sharing
+```
+
+<div align="center">
+
+### Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/kavindu-umayanga/) ·
+[GitHub](https://github.com/kavinduumayanga)
+
+---
+
+**Learn the system. Automate the repeatable. Engineer for reliability.**
+
+`kavindu@cloudops:~$` █
+
+</div>
