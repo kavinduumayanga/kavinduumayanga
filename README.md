@@ -9,7 +9,7 @@
 ```
 
 <a href="https://github.com/kavinduumayanga">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=640&height=40&lines=%24+whoami;Aspiring+Cloud+%26+DevOps+Engineer;Senior+Microsoft+Student+Ambassador;Learning+in+public.+Shipping+with+pipelines." alt="Typing animation: Aspiring Cloud and DevOps Engineer, Senior Microsoft Student Ambassador" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=3FB950&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=%24+whoami;Aspiring+Cloud+%26+DevOps+Engineer;Senior+Microsoft+Student+Ambassador;Learning+in+public.+Shipping+with+pipelines." alt="Typing animation: Aspiring Cloud and DevOps Engineer, Senior Microsoft Student Ambassador" />
 </a>
 
 <br />
@@ -29,11 +29,11 @@
 ### `$ ls ./stack`
 
 <p>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-155485?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-1B416D?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Bash-19592A?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Infrastructure_Monitoring-30363D?style=for-the-badge" alt="Infrastructure Monitoring" />
 </p>
 
@@ -47,10 +47,10 @@
 ```
 
 <p>
-  <img src="https://img.shields.io/badge/AZ--104-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-104" />
-  <img src="https://img.shields.io/badge/AZ--900-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-900" />
-  <img src="https://img.shields.io/badge/GH--200-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GH-200" />
-  <img src="https://img.shields.io/badge/GH--900-181717?style=flat-square&logo=github&logoColor=white" alt="GH-900" />
+  <img src="https://img.shields.io/badge/AZ--104-0078D4?style=flat-square" alt="AZ-104" />
+  <img src="https://img.shields.io/badge/AZ--900-0078D4?style=flat-square" alt="AZ-900" />
+  <img src="https://img.shields.io/badge/GH--200-1B416D?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GH-200" />
+  <img src="https://img.shields.io/badge/GH--900-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GH-900" />
 </p>
 
 ### `$ git log --community`
@@ -65,8 +65,8 @@
 ### `$ cat stats.log`
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=kavinduumayanga&show_icons=true&hide_border=false&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinduumayanga&layout=compact&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&border_color=30363d" alt="Top languages" />
+  <img src="https://img.shields.io/github/stars/kavinduumayanga?style=flat-square&amp;label=GitHub%20stars&amp;labelColor=0d1117&amp;color=19592a&amp;logo=github&amp;logoColor=3fb950" alt="Total stars on Kavindu's GitHub repositories" />
+  <img src="https://img.shields.io/github/followers/kavinduumayanga?style=flat-square&amp;label=followers&amp;labelColor=0d1117&amp;color=1b416d&amp;logo=github&amp;logoColor=58a6ff" alt="Kavindu's GitHub follower count" />
 </p>
 
 ### `$ ./snake.sh`
@@ -79,8 +79,8 @@
 ### `$ ./connect.sh`
 
 <p>
-  <a href="https://www.linkedin.com/in/kavinduumayanga/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/kavinduumayanga"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kavinduumayanga/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/kavinduumayanga"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
 ```bash
