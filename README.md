@@ -1,12 +1,6 @@
 <div align="center">
 
-```text
-  _  __            _           _
- | |/ /__ ___   __(_)_ __   __| |_   _
- | ' // _` \ \ / /| | '_ \ / _` | | | |
- | . \ (_| |\ V / | | | | | (_| | |_| |
- |_|\_\__,_| \_/  |_|_| |_|\__,_|\__,_|
-```
+<img src="assets/wordmark.svg" width="356" alt="Kavindu, written in terminal ASCII art" />
 
 <a href="https://github.com/kavinduumayanga">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=3FB950&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=%24+whoami;Aspiring+Cloud+%26+DevOps+Engineer;Senior+Microsoft+Student+Ambassador;Learning+in+public.+Shipping+with+pipelines." alt="Typing animation: Aspiring Cloud and DevOps Engineer, Senior Microsoft Student Ambassador" />
@@ -39,12 +33,12 @@
 
 ### `$ cat certs.txt`
 
-```bash
-[ok] Microsoft Certified: Azure Administrator Associate (AZ-104)
-[ok] Microsoft Certified: Azure Fundamentals (AZ-900)
-[ok] GitHub Actions (GH-200)
+<p><samp>
+[ok] Microsoft Certified: Azure Administrator Associate (AZ-104)<br>
+[ok] Microsoft Certified: Azure Fundamentals (AZ-900)<br>
+[ok] GitHub Actions (GH-200)<br>
 [ok] GitHub Foundations (GH-900)
-```
+</samp></p>
 
 <p>
   <img src="https://img.shields.io/badge/AZ--104-0078D4?style=flat-square" alt="AZ-104" />
@@ -55,12 +49,12 @@
 
 ### `$ git log --community`
 
-```bash
-* Senior Microsoft Student Ambassador ........ Aug 2026 - now
-* Community Lead, Microsoft IT Pro Community . Sri Lanka, May 2026 - now
-* Sub Lead (Marketing), MS Club of SLIIT ..... Feb 2026 - now
-* Speaker, TechXplore 2.0 .................... AI Chatbots with Azure AI Foundry
-```
+<p><samp>
+* Senior Microsoft Student Ambassador — Aug 2026 - now<br>
+* Community Lead, Microsoft IT Pro Community Sri Lanka — May 2026 - now<br>
+* Sub Lead (Marketing), MS Club of SLIIT — Feb 2026 - now<br>
+* Speaker, TechXplore 2.0 — AI Chatbots with Azure AI Foundry
+</samp></p>
 
 ### `$ cat stats.log`
 
