@@ -67,22 +67,18 @@ location: Sri Lanka
 
 ### `$ cat certs.txt`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="40" align="middle" alt="" />
-  &nbsp;&nbsp;<samp><b>AZ-104</b> · Microsoft Certified: Azure Administrator Associate</samp>
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="40" align="middle" alt="" />
-  &nbsp;&nbsp;<samp><b>AZ-900</b> · Microsoft Certified: Azure Fundamentals</samp>
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" align="middle" alt="" />
-  &nbsp;&nbsp;<samp><b>GH-200</b> · GitHub Actions</samp>
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" align="middle" alt="" />
-  &nbsp;&nbsp;<samp><b>GH-900</b> · GitHub Foundations</samp>
-</p>
+<div align="center">
+  <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="140" alt="Azure Administrator Associate badge" />
+  &nbsp;&nbsp;
+  <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="140" alt="Azure Fundamentals badge" />
+  &nbsp;&nbsp;
+  <img src="https://learn.microsoft.com/media/learn/certification/badges/github-actions.svg" width="140" alt="GitHub Actions badge" />
+  &nbsp;&nbsp;
+  <img src="https://learn.microsoft.com/media/learn/certification/badges/github-foundations.svg" width="140" alt="GitHub Foundations badge" />
+  &nbsp;&nbsp;
+  <br />
+  <sub><samp>AZ-104 Azure Administrator · AZ-900 Azure Fundamentals · GH-200 GitHub Actions · GH-900 GitHub Foundations</samp></sub>
+</div>
 
 ### `$ git log --community`
 
