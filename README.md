@@ -10,9 +10,26 @@
 
 <img src="assets/terminal-boot.svg" alt="Animated terminal: Kavindu Umayanga, Aspiring Cloud and DevOps Engineer, Senior Microsoft Student Ambassador" width="800" />
 
+<p>
+  <a href="https://www.linkedin.com/in/kavindu-umayanga/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/github/followers/kavinduumayanga?style=for-the-badge&amp;label=followers&amp;labelColor=0d1117&amp;color=1b416d&amp;logo=github&amp;logoColor=58a6ff" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/kavinduumayanga?style=for-the-badge&amp;label=stars&amp;labelColor=0d1117&amp;color=19592a&amp;logo=github&amp;logoColor=3fb950" alt="GitHub stars" />
+</p>
+
 </div>
 
 ---
+
+### `$ cat about.yml`
+
+```yaml
+name: Kavindu Umayanga
+role: Aspiring Cloud & DevOps Engineer
+education: Undergraduate @ SLIIT
+community: Senior Microsoft Student Ambassador
+interests: [Linux, Cloud, Automation, CI/CD]
+location: Sri Lanka
+```
 
 ### `$ ./pipeline.sh`
 
@@ -22,61 +39,67 @@
 
 ### `$ ls ./stack`
 
-<p>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure" />
-  <img src="https://img.shields.io/badge/Docker-155485?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-1B416D?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Bash-19592A?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Infrastructure_Monitoring-30363D?style=for-the-badge" alt="Infrastructure Monitoring" />
-</p>
+| Layer | Tools |
+|---|---|
+| `cloud/` | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge) |
+| `os-and-scripting/` | ![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-19592A?style=for-the-badge&logo=gnubash&logoColor=white) |
+| `containers-and-cicd/` | ![Docker](https://img.shields.io/badge/Docker-155485?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1B416D?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| `servers-and-data/` | ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
+| `monitoring/` | ![Infrastructure Monitoring](https://img.shields.io/badge/Infrastructure_Monitoring-30363D?style=for-the-badge) |
+
+### `$ ls ./projects`
+
+| Project | What it does |
+|---|---|
+| [**linux-server-health-monitor**](https://github.com/kavinduumayanga/linux-server-health-monitor) | Bash tool for resource, network, service and website checks, with automated service recovery, logging and cron |
+| [**devops-multi-tier-deployment**](https://github.com/kavinduumayanga/devops-multi-tier-deployment) | DevOps dashboard demonstrating Nginx load balancing, Apache Tomcat, MySQL and Memcached |
+
+<details>
+<summary><code>$ ls ./projects/other</code></summary>
+
+<br>
+
+| Project | What it does |
+|---|---|
+| [**tutorsphere-platform**](https://github.com/kavinduumayanga/tutorsphere-platform) | Tutor and course booking platform for STEM and ICT |
+| [**evoria-event-management-system**](https://github.com/kavinduumayanga/evoria-event-management-system) | Mobile event booking and management with React Native and Node.js |
+| [**soldier-health-monitoring-system-iot**](https://github.com/kavinduumayanga/soldier-health-monitoring-system-iot) | ESP32 and Blynk system for soldier health and location monitoring |
+
+</details>
 
 ### `$ cat certs.txt`
 
-<p><samp>
-[ok] Microsoft Certified: Azure Administrator Associate (AZ-104)<br>
-[ok] Microsoft Certified: Azure Fundamentals (AZ-900)<br>
-[ok] GitHub Actions (GH-200)<br>
-[ok] GitHub Foundations (GH-900)
-</samp></p>
-
-<p>
-  <img src="https://img.shields.io/badge/AZ--104-0078D4?style=flat-square" alt="AZ-104" />
-  <img src="https://img.shields.io/badge/AZ--900-0078D4?style=flat-square" alt="AZ-900" />
-  <img src="https://img.shields.io/badge/GH--200-1B416D?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GH-200" />
-  <img src="https://img.shields.io/badge/GH--900-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GH-900" />
-</p>
+```text
+[ OK ] AZ-104   Microsoft Certified: Azure Administrator Associate
+[ OK ] AZ-900   Microsoft Certified: Azure Fundamentals
+[ OK ] GH-200   GitHub Actions
+[ OK ] GH-900   GitHub Foundations
+```
 
 ### `$ git log --community`
 
-<p><samp>
-* Senior Microsoft Student Ambassador — Aug 2026 - now<br>
-* Community Lead, Microsoft IT Pro Community Sri Lanka — May 2026 - now<br>
-* Sub Lead (Marketing), MS Club of SLIIT — Feb 2026 - now<br>
-* Speaker, TechXplore 2.0 — AI Chatbots with Azure AI Foundry
-</samp></p>
-
-### `$ cat stats.log`
-
-<p>
-  <img src="https://img.shields.io/github/stars/kavinduumayanga?style=flat-square&amp;label=GitHub%20stars&amp;labelColor=0d1117&amp;color=19592a&amp;logo=github&amp;logoColor=3fb950" alt="Total stars on Kavindu's GitHub repositories" />
-  <img src="https://img.shields.io/github/followers/kavinduumayanga?style=flat-square&amp;label=followers&amp;labelColor=0d1117&amp;color=1b416d&amp;logo=github&amp;logoColor=58a6ff" alt="Kavindu's GitHub follower count" />
-</p>
+```text
+* Senior Microsoft Student Ambassador                    Aug 2026 - now
+* Community Lead, Microsoft IT Pro Community Sri Lanka   May 2026 - now
+* Sub Lead (Marketing), MS Club of SLIIT                 Feb 2026 - now
+* Speaker, TechXplore 2.0: AI Chatbots with Azure AI Foundry
+```
 
 ### `$ ./snake.sh`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kavinduumayanga/kavinduumayanga/output/github-snake-dark.svg" />
-  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/kavinduumayanga/kavinduumayanga/output/github-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/kavinduumayanga/kavinduumayanga/output/github-snake.svg" width="100%" />
 </picture>
 
-### `$ ./connect.sh`
+---
 
-<p>
-  <a href="https://www.linkedin.com/in/kavindu-umayanga/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/kavinduumayanga"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-</p>
+<div align="center">
 
-```bash
-$ _
+```console
+kavindu@cloud:~$ echo "Learning in public. Shipping with pipelines."
+Learning in public. Shipping with pipelines.
+kavindu@cloud:~$ _
 ```
+
+</div>
