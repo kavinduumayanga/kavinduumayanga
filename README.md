@@ -67,12 +67,22 @@ location: Sri Lanka
 
 ### `$ cat certs.txt`
 
-```text
-[ OK ] AZ-104   Microsoft Certified: Azure Administrator Associate
-[ OK ] AZ-900   Microsoft Certified: Azure Fundamentals
-[ OK ] GH-200   GitHub Actions
-[ OK ] GH-900   GitHub Foundations
-```
+<p>
+  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="40" align="middle" alt="" />
+  &nbsp;&nbsp;<samp><b>AZ-104</b> · Microsoft Certified: Azure Administrator Associate</samp>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="40" align="middle" alt="" />
+  &nbsp;&nbsp;<samp><b>AZ-900</b> · Microsoft Certified: Azure Fundamentals</samp>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" align="middle" alt="" />
+  &nbsp;&nbsp;<samp><b>GH-200</b> · GitHub Actions</samp>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" align="middle" alt="" />
+  &nbsp;&nbsp;<samp><b>GH-900</b> · GitHub Foundations</samp>
+</p>
 
 ### `$ git log --community`
 
