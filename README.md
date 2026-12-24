@@ -40,28 +40,45 @@ location: Sri Lanka
 ### `$ ls ./stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=azure,linux,bash,docker,githubactions,github,nginx,mysql&theme=dark&perline=8" alt="Azure, Linux, Bash, Docker, GitHub Actions, GitHub, Nginx, MySQL" />
+  <img src="https://skillicons.dev/icons?i=azure,aws,linux,bash,docker,jenkins,githubactions,github,nginx,mysql&theme=dark&perline=10" alt="Azure, AWS, Linux, Bash, Docker, Jenkins, GitHub Actions, GitHub, Nginx, MySQL" />
   <br />
-  <sub><samp>azure · linux · bash · docker · github actions · github · nginx · mysql · infrastructure monitoring</samp></sub>
+  <sub><samp>azure · aws · linux · bash · docker · jenkins · github actions · github · nginx · mysql · infrastructure monitoring</samp></sub>
 </div>
 
 ### `$ ls ./projects`
 
-| Project | What it does |
-|---|---|
-| [**linux-server-health-monitor**](https://github.com/kavinduumayanga/linux-server-health-monitor) | Bash tool for resource, network, service and website checks, with automated service recovery, logging and cron |
-| [**devops-multi-tier-deployment**](https://github.com/kavinduumayanga/devops-multi-tier-deployment) | DevOps dashboard demonstrating Nginx load balancing, Apache Tomcat, MySQL and Memcached |
+#### [🚀 AWS Jenkins CI/CD Pipeline](https://github.com/kavinduumayanga/aws-jenkins-cicd-pipeline)
+
+End-to-end delivery of my DeployPulse app: a GitHub webhook triggers Jenkins, which tests, checks code quality, containerizes and deploys to Amazon ECS through ECR.
+
+<img src="https://skillicons.dev/icons?theme=dark&i=jenkins,aws,docker,maven,github" height="36" alt="Jenkins · AWS ECR/ECS · Docker · Maven · SonarQube · GitHub" />
+
+<sub><samp>Jenkins · AWS ECR/ECS · Docker · Maven · SonarQube · GitHub</samp></sub>
+
+#### [🎓 TutorSphere](https://github.com/kavinduumayanga/tutorsphere-platform)
+
+A web-based tutor and course booking platform for STEM and ICT.
+
+<img src="https://skillicons.dev/icons?theme=dark&i=ts" height="36" alt="TypeScript" />
+
+<sub><samp>TypeScript</samp></sub>
+
+#### [🪖 Soldier Health Monitoring System](https://github.com/kavinduumayanga/soldier-health-monitoring-system-iot)
+
+University IoT project that monitors soldier health and location.
+
+<img src="https://skillicons.dev/icons?theme=dark&i=arduino" height="36" alt="ESP32 · Blynk · IoT" />
+
+<sub><samp>ESP32 · Blynk · IoT</samp></sub>
 
 <details>
-<summary><code>$ ls ./projects/other</code></summary>
+<summary><code>$ ls ./projects/more</code></summary>
 
 <br>
 
-| Project | What it does |
-|---|---|
-| [**tutorsphere-platform**](https://github.com/kavinduumayanga/tutorsphere-platform) | Tutor and course booking platform for STEM and ICT |
-| [**evoria-event-management-system**](https://github.com/kavinduumayanga/evoria-event-management-system) | Mobile event booking and management with React Native and Node.js |
-| [**soldier-health-monitoring-system-iot**](https://github.com/kavinduumayanga/soldier-health-monitoring-system-iot) | ESP32 and Blynk system for soldier health and location monitoring |
+- [**linux-server-health-monitor**](https://github.com/kavinduumayanga/linux-server-health-monitor): Bash monitoring with automated service recovery
+- [**devops-multi-tier-deployment**](https://github.com/kavinduumayanga/devops-multi-tier-deployment): Nginx load balancing, Tomcat, MySQL and Memcached
+- [**evoria-event-management-system**](https://github.com/kavinduumayanga/evoria-event-management-system): mobile event booking with React Native and Node.js
 
 </details>
 
