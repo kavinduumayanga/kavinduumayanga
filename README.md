@@ -39,13 +39,11 @@ location: Sri Lanka
 
 ### `$ ls ./stack`
 
-| Layer | Tools |
-|---|---|
-| `cloud/` | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge) |
-| `os-and-scripting/` | ![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-19592A?style=for-the-badge&logo=gnubash&logoColor=white) |
-| `containers-and-cicd/` | ![Docker](https://img.shields.io/badge/Docker-155485?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1B416D?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-| `servers-and-data/` | ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
-| `monitoring/` | ![Infrastructure Monitoring](https://img.shields.io/badge/Infrastructure_Monitoring-30363D?style=for-the-badge) |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=azure,linux,bash,docker,githubactions,github,nginx,mysql&theme=dark&perline=8" alt="Azure, Linux, Bash, Docker, GitHub Actions, GitHub, Nginx, MySQL" />
+  <br />
+  <sub><samp>azure · linux · bash · docker · github actions · github · nginx · mysql · infrastructure monitoring</samp></sub>
+</div>
 
 ### `$ ls ./projects`
 
